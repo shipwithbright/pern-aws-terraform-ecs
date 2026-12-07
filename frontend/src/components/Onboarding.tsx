@@ -9,7 +9,6 @@ import {
   Clock, 
   AlertCircle,
   Target,
-  TrendingUp,
   DollarSign,
   ArrowRight,
   ArrowLeft,

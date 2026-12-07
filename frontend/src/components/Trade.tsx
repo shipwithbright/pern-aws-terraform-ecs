@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import Layout from './Layout';
-import { TrendingUp, TrendingDown, Calendar, DollarSign, BarChart3, Filter, Download, Plus, CheckCircle, Clock, AlertCircle } from 'lucide-react';
+import { TrendingUp, TrendingDown, BarChart3, Filter, Download, Plus, CheckCircle, Clock, AlertCircle } from 'lucide-react';
 
 interface Trade {
   id: string;

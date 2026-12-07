@@ -5,11 +5,9 @@ import {
   DollarSign, 
   TrendingUp, 
   Activity,
-  UserCheck,
   AlertTriangle,
   Settings,
   BarChart3,
-  PieChart,
   Filter,
   Download,
   Search,
@@ -25,7 +23,7 @@ interface BackOfficeProps {
   onNavigate: (page: string) => void;
 }
 
-const BackOffice: React.FC<BackOfficeProps> = ({ onNavigate }) => {
+const BackOffice: React.FC<BackOfficeProps> = () => {
   const [selectedTab, setSelectedTab] = useState('overview');
   const [searchTerm, setSearchTerm] = useState('');
 

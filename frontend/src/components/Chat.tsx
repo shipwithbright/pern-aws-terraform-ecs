@@ -1,5 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
+import React, { useEffect, useRef, useState } from 'react';
 import { Send, Paperclip, Smile, PlusCircle, User, Phone, Video, MoreHorizontal, Search } from 'lucide-react';
 import Layout from './Layout';
 

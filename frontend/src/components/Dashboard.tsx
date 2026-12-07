@@ -5,8 +5,6 @@ import {
   DollarSign, 
   PieChart, 
   BarChart3,
-  ArrowUpRight,
-  ArrowDownRight,
   Filter,
   Download,
   AlertCircle
@@ -65,7 +63,7 @@ const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
   const [sortConfig, setSortConfig] = useState({ key: '', direction: 'asc' });
   const [dashboardData, setDashboardData] = useState<DashboardData | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState('');
+  const [error] = useState('');
 
   // Fetch dashboard data on component mount
   useEffect(() => {
@@ -208,11 +206,6 @@ const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
     { month: 'Aug', value: 25200 }
   ];
 
-  const investmentGoals = [
-    { name: 'Emergency Fund', target: 50000, current: 32000, progress: 64 },
-    { name: 'Retirement', target: 200000, current: 85000, progress: 42.5 },
-    { name: 'House Down Payment', target: 100000, current: 25000, progress: 25 }
-  ];
 
   const handleSort = (key: string) => {
     let direction = 'asc';
@@ -586,7 +579,7 @@ export default Dashboard;
 function BondsFeed() {
   const [items, setItems] = useState<Array<{ name: string; coupon: number; yieldPct: number; price: number }>>([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState('');
+  const [error] = useState('');
 
   useEffect(() => {
     const load = async () => {
@@ -595,7 +588,7 @@ function BondsFeed() {
         if (!res.ok) throw new Error('Failed to load bonds feed');
         const data = await res.json();
         setItems(data.slice(0, 3));
-      } catch (e: any) {
+      } catch {
         setError('Unable to load bonds feed');
       } finally {
         setLoading(false);
@@ -634,7 +627,7 @@ function CropsFeed() {
         if (!res.ok) throw new Error('Failed to load crops feed');
         const data = await res.json();
         setItems(data.slice(0, 3));
-      } catch (e: any) {
+      } catch {
         setError('Unable to load crops feed');
       } finally {
         setLoading(false);
