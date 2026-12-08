@@ -18,3 +18,14 @@ variable "enable_nat_gateway" {
   type        = bool
   default     = false
 }
+
+variable "image_tag" {
+  type    = string
+  default = "latest"
+}
+
+variable "desired_count" {
+  description = "Tasks per service. Set to 0 to pause Fargate billing."
+  type        = number
+  default     = 1
+}

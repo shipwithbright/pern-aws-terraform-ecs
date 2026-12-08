@@ -52,6 +52,7 @@ END;
 $$ language 'plpgsql';
 
 -- Create trigger for Members table
+DROP TRIGGER IF EXISTS update_members_updated_at ON Members;
 CREATE TRIGGER update_members_updated_at 
     BEFORE UPDATE ON Members 
     FOR EACH ROW EXECUTE FUNCTION update_updated_at_column();

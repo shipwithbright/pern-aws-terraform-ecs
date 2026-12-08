@@ -33,3 +33,15 @@ output "db_endpoint" {
 output "db_secret_arn" {
   value = aws_db_instance.main.master_user_secret[0].secret_arn
 }
+
+output "alb_dns_name" {
+  value = aws_lb.main.dns_name
+}
+
+output "cluster_name" {
+  value = aws_ecs_cluster.main.name
+}
+
+output "public_subnets_csv" {
+  value = join(",", aws_subnet.public[*].id)
+}
