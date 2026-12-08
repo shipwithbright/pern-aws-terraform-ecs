@@ -21,3 +21,7 @@ output "app_sg_id" {
 output "db_sg_id" {
   value = aws_security_group.db.id
 }
+
+output "ecr_repository_urls" {
+  value = { for k, r in aws_ecr_repository.app : k => r.repository_url }
+}
