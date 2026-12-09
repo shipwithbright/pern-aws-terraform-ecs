@@ -29,3 +29,8 @@ variable "desired_count" {
   type        = number
   default     = 1
 }
+
+variable "alert_email" {
+  description = "Where alarm notifications are sent"
+  type        = string
+}
