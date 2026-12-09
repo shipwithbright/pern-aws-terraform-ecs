@@ -34,3 +34,9 @@ variable "alert_email" {
   description = "Where alarm notifications are sent"
   type        = string
 }
+
+variable "github_repo" {
+  description = "GitHub repo allowed to deploy (owner/name)"
+  type        = string
+  default     = "shipwithbright/pern-aws-terraform-ecs"
+}
