@@ -77,9 +77,9 @@ terraform apply
 - [x] Dockerfiles and Compose stack
 - [x] CI: lint, build, publish images
 - [x] Terraform: VPC, ECR, RDS
-- [ ] ECS Fargate services and ALB
-- [ ] CloudWatch logs and alarms
-- [ ] CI deploy to AWS using GitHub OIDC
+- [x] ECS Fargate services and ALB
+- [x] CloudWatch logs and alarms
+- [x] CI deploy to AWS using GitHub OIDC
 - [ ] Kubernetes manifests and Argo CD (GitOps)
 
 ## Security Notes
