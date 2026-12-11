@@ -88,4 +88,4 @@ Never commit `.env`, `*.tfstate`, or `*.pem` files. Production deployments must 
 
 ## Author
 
-Amonu. Built as a DevOps portfolio project.
+Bright. Built as a DevOps portfolio project.

@@ -40,3 +40,9 @@ variable "github_repo" {
   type        = string
   default     = "shipwithbright/pern-aws-terraform-ecs"
 }
+
+variable "github_sub_prefix" {
+  description = "Immutable subject prefix from: gh api repos/OWNER/REPO/actions/oidc/customization/sub"
+  type        = string
+  default     = "repo:shipwithbright@78245431/pern-aws-terraform-ecs@1477344673"
+}
